@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Olivia · Scene 13 · Final Monologue & Conflict</title>
+<style>
+:root{
+  --bg:#0f1115;--panel:#171b22;--paper:#f3ecdc;--ink:#e9e1d0;--muted:#b7ab90;
+  --gold:#b69352;--gold2:#d6be88;--line:#2b313c;--ok:#2e8b57;--bad:#b44a4a;
+  --shadow:0 14px 34px rgba(0,0,0,.35)
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:
+radial-gradient(circle at top, rgba(182,147,82,.09), transparent 26%),
+linear-gradient(180deg,#10131a 0%,#0e1014 100%);
+color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+.wrap{width:min(1000px,94%);margin:28px auto}
+.section{background:linear-gradient(180deg,rgba(23,27,34,.96),rgba(20,24,31,.98));
+border:1px solid rgba(214,190,136,.12);border-radius:20px;box-shadow:var(--shadow);
+padding:22px;margin-bottom:20px}
+h1,h2{color:var(--paper)}
+.line-en{font-size:1.2rem;margin:10px 0}
+.line-es{color:#d8ccb2;font-size:1rem}
+.phon{color:var(--gold2);font-size:.95rem;margin-bottom:8px}
+button{margin-top:10px;padding:10px 14px;border-radius:10px;
+border:1px solid var(--gold2);background:#2a3441;color:white;cursor:pointer}
+.speak{background:#6a4d1f}
+.dialogue{border-left:4px solid var(--gold);padding-left:10px;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="section">
+<h1>🎭 Scene 13 · Olivia Final</h1>
+<p>Monólogo final + conflicto con el marido</p>
+</div>
+
+<div class="section">
+<h2>✍️ Diario de Olivia</h2>
+
+<div class="line-en">Tonight... I understand her better.</div>
+<div class="line-es">Esta noche la entiendo mejor.</div>
+<button class="speak" onclick="speak('Tonight... I understand her better.')">🔊 SPEAK</button>
+
+<div class="line-en">She wasn't buying clothes... she was buying hope.</div>
+<div class="line-es">No compraba ropa... compraba esperanza.</div>
+<button class="speak" onclick="speak('She was not buying clothes. She was buying hope.')">🔊 SPEAK</button>
+
+<div class="line-en">Like Madame Bovary... she believed something outside could fix what was broken inside.</div>
+<div class="line-es">Como Madame Bovary... creía que algo externo podía arreglar lo roto dentro.</div>
+<button class="speak" onclick="speak('Like Madame Bovary, she believed something outside could fix what was broken inside.')">🔊 SPEAK</button>
+
+<div class="line-en">But it never does.</div>
+<div class="line-es">Pero nunca lo hace.</div>
+<button class="speak" onclick="speak('But it never does.')">🔊 SPEAK</button>
+
+</div>
+
+<div class="section">
+<h2>⚔️ Conflicto con el marido</h2>
+
+<div class="dialogue">
+<div class="line-en"><strong>Husband:</strong> You’re not writing about her anymore.</div>
+<button class="speak" onclick="speak('You are not writing about her anymore.')">🔊</button>
+
+<div class="line-en"><strong>Olivia:</strong> Of course I am.</div>
+<button class="speak" onclick="speak('Of course I am.')">🔊</button>
+
+<div class="line-en"><strong>Husband:</strong> No... you’re writing about yourself.</div>
+<button class="speak" onclick="speak('No, you are writing about yourself.')">🔊</button>
+
+<div class="line-en"><strong>Olivia:</strong> That’s not true.</div>
+<button class="speak" onclick="speak('That is not true.')">🔊</button>
+
+<div class="line-en"><strong>Husband:</strong> You chase control the same way she chased beauty.</div>
+<button class="speak" onclick="speak('You chase control the same way she chased beauty.')">🔊</button>
+
+<div class="line-en"><strong>Olivia:</strong> I solve problems.</div>
+<button class="speak" onclick="speak('I solve problems.')">🔊</button>
+
+<div class="line-en"><strong>Husband:</strong> No... you just win.</div>
+<button class="speak" onclick="speak('No, you just win.')">🔊</button>
+</div>
+
+</div>
+
+<div class="section">
+<h2>🎬 Cierre</h2>
+
+<div class="line-en">In the end... the shops were only mirrors.</div>
+<div class="line-es">Al final... las tiendas eran espejos.</div>
+<button class="speak" onclick="speak('In the end, the shops were only mirrors.')">🔊 SPEAK</button>
+
+<div class="line-en">And I’m not sure I like what I see.</div>
+<div class="line-es">Y no estoy segura de que me guste lo que veo.</div>
+<button class="speak" onclick="speak('And I am not sure I like what I see.')">🔊 SPEAK</button>
+
+</div>
+
+</div>
+
+<script>
+function speak(text){
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-GB';
+  utter.rate = 0.8;
+  utter.pitch = 0.9;
+  speechSynthesis.cancel();
+  speechSynthesis.speak(utter);
+}
+</script>
+
+</body>
+</html>
